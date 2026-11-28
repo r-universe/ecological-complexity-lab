@@ -13,7 +13,7 @@
 [submodule "infomap"]
 	path = infomap
 	url = https://github.com/mapequation/infomap
-	branch = *release
+	branch = v2.16.1
 	subdir = interfaces/R/infomap
 	registered = false
 [submodule "infomapecology"]
