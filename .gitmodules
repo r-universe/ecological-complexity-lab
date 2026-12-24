@@ -10,6 +10,10 @@
 	path = ggmira
 	url = https://github.com/Ecological-Complexity-Lab/ggmira
 	branch = v1.0.1
+[submodule "infomap"]
+	path = infomap
+	url = https://github.com/mapequation/infomap
+	subdir = interfaces/R/infomap
 [submodule "infomapecology"]
 	path = infomapecology
 	url = https://github.com/Ecological-Complexity-Lab/infomap_ecology_package
