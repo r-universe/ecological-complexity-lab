@@ -10,5 +10,9 @@
   {
     "package": "ggmira",
     "releasetag": true
+  },
+  {
+    "package": "infomap",
+    "releasetag": true
   }
 ]

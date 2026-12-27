@@ -13,7 +13,9 @@
 [submodule "infomap"]
 	path = infomap
 	url = https://github.com/mapequation/infomap
+	branch = *release
 	subdir = interfaces/R/infomap
+	registered = false
 [submodule "infomapecology"]
 	path = infomapecology
 	url = https://github.com/Ecological-Complexity-Lab/infomap_ecology_package
